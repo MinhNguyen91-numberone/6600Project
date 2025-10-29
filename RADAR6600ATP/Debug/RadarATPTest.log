@@ -1,0 +1,13 @@
+﻿cl : command line warning D9035: option 'Gm' has been deprecated and will be removed in a future release
+  RadarATPTestDlg.cpp
+C:\Users\Minh.Nguyen\Desktop\RAR-6600\RADAR6600ATP\RadarATPTestDlg.cpp(615,7): warning C4101: 'length1': unreferenced local variable
+C:\Users\Minh.Nguyen\Desktop\RAR-6600\RADAR6600ATP\RadarATPTestDlg.cpp(615,16): warning C4101: 'length2': unreferenced local variable
+C:\Users\Minh.Nguyen\Desktop\RAR-6600\RADAR6600ATP\RadarATPTestDlg.cpp(820,1): warning C4819: The file contains a character that cannot be represented in the current code page (950). Save the file in Unicode format to prevent data loss
+  PC2MCUlib.cpp
+  Generating Code...
+  Compiling...
+  RadarATPTest.cpp
+  PLCCurrent.cpp
+  CControlTestBuzzel.cpp
+  Generating Code...
+  RadarATPTest.vcxproj -> C:\Users\Minh.Nguyen\Desktop\RAR-6600\RADAR6600ATP\Debug\RadarATPTest.exe

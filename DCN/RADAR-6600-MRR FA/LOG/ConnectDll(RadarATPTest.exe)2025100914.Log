@@ -1,0 +1,14 @@
+2025-10-09 14:14:15  [          ] File    : C:\Users\user\Desktop\RADAR-6600-MRR FA\RadarATPTest.exe
+2025-10-09 14:14:15  [          ] Version : 1.0.3.4
+2025-10-09 14:14:15  [          ] (TCenter1.Create)Listen Port 設為 6312
+2025-10-09 14:14:15  [          ] (TCenter1.Create)Create Start
+2025-10-09 14:14:15  [ERROR     ] (TThreadTCPServerPCClient.Create)Windows socket error: 一次只能用一個通訊端位址 (通訊協定/網路位址/連接埠)。 (10048), on API 'bind'
+2025-10-09 14:14:15  [          ] (TCenter1.Create)Create Over
+2025-10-09 14:14:25  [ERROR     ] (SajetTransStartType)No Server Connected
+2025-10-09 14:45:59  [          ] SajetTransClose被呼叫
+2025-10-09 14:45:59  [          ] (TCenter1.Destroy)Destroy Start
+2025-10-09 14:45:59  [          ] (TThreadTCPServerPCClient.Destroy)Cloes TCP/IP Server Start
+2025-10-09 14:45:59  [          ] (TThreadTCPServerPCClient.Destroy)Cloes TCP/IP Server Over
+2025-10-09 14:45:59  [          ] (TCenter1.Destroy)Destroy Over
+2025-10-09 14:45:59  [          ] (TThreadTCPServerRsv.Destroy)Destroy Send Thread Start
+2025-10-09 14:45:59  [          ] (TThreadTCPServerRsv.Destroy)Destroy Send Thread Over

@@ -1,0 +1,10 @@
+# Visual Studio and IDE files to ignore
+.vs/
+*.user
+*.suo
+# Binary/Compiled files to ignore
+*.exe
+*.dll
+
+# Common system/temp files
+Thumbs.db

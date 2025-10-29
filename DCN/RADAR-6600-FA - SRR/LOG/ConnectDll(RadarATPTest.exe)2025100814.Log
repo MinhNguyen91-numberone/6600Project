@@ -1,0 +1,134 @@
+2025-10-08 14:11:11  [          ] File    : C:\Users\user\Desktop\RADAR-6600-FA\RadarATPTest.exe
+2025-10-08 14:11:11  [          ] Version : 1.0.3.4
+2025-10-08 14:11:11  [          ] (TCenter1.Create)Listen Port 砞 6312
+2025-10-08 14:11:11  [          ] (TCenter1.Create)Create Start
+2025-10-08 14:11:12  [          ] (TThreadTCPServerPCClient.ServerSocketListen)TCP/IP Server Listening with :6312
+2025-10-08 14:11:12  [          ] (TCenter1.Create)Create Over
+2025-10-08 14:11:22  [ERROR     ] (SajetTransStartType)No Server Connected
+2025-10-08 14:11:24  [          ] (TThreadTCPServerPCClient.ServerSocketAccept)TCP/IP Client Accept - 192.168.3.3:6312
+2025-10-08 14:11:24  [          ] (TThreadTCPServerPCClient.ServerSocketGetThread)TCP/IP Client Get Thread - 192.168.3.3:59637
+2025-10-08 14:11:24  [          ] (TThreadTCPServerMainPCClient.Create)Create TCP Server Thread OK[192.168.3.3:59637]
+2025-10-08 14:11:24  [          ] (TThreadTCPServerPCClient.ServerSocketGetThread)TCP/IP Client Get Thread - 192.168.3.3:59637 OK
+2025-10-08 14:11:24  [          ] (TThreadTCPServerMainPCClient.ClientExecute)Execute Rsv Data Thread Start[192.168.3.3:59637]
+2025-10-08 14:11:25  [          ] (TThreadTCPServerMainPCClient.executeRsvData.checkLink)Link Remote Server[192.168.3.3:59637]
+2025-10-08 14:11:25  [          ] (TCenter1.onRsvRemoteData)Terminal Data - [G:4][D:3] On LineLine : ExtendStage : ExtendProcess : Extend_PDTerminal : Extend_PD_FA04========================================ATS ATE
+2025-10-08 14:13:48  [          ] SajetTransClose砆㊣
+2025-10-08 14:13:48  [          ] (TCenter1.Destroy)Destroy Start
+2025-10-08 14:13:48  [          ] (TThreadTCPServerPCClient.Destroy)Cloes TCP/IP Server Start
+2025-10-08 14:13:48  [          ] (TThreadTCPServerPCClient.ServerSocketClientDisconnect)TCP/IP Client Disconnect - 192.168.3.3:6312
+2025-10-08 14:13:48  [ERROR     ] (TThreadTCPServerSend.Execute.sendDataToRemote)Write error 6, 北絏礚
+2025-10-08 14:13:48  [ERROR     ] (TThreadTCPServerMainPCClient.ClientExecute.rsvDataFromSocket)Read error 6, 北絏礚[192.168.3.3:59637]
+2025-10-08 14:13:48  [TEST      ] (TThreadTCPServerPCClient.executeRsvData.checkLink)Show Form Connect
+2025-10-08 14:13:48  [          ] (TThreadTCPServerMainPCClient.ClientExecute)Execute Rsv Data Thread Over[192.168.3.3:59637]
+2025-10-08 14:13:48  [          ] (TThreadTCPServerMainPCClient.Destroy)Destroy TCP Server Thread Start[192.168.3.3:59637]
+2025-10-08 14:13:48  [          ] (TThreadTCPServerMainPCClient.Destroy)Destroy TCP Server Thread OK[192.168.3.3:59637]
+2025-10-08 14:13:48  [          ] (TThreadTCPServerSend.Destroy)Destroy Send Thread Start
+2025-10-08 14:13:48  [          ] (TThreadTCPServerSend.Destroy)Destroy Send Thread Over
+2025-10-08 14:13:48  [          ] (TThreadTCPServerPCClient.Destroy)Cloes TCP/IP Server Over
+2025-10-08 14:13:48  [          ] (TThreadTCPServerRsv.Destroy)Destroy Send Thread Start
+2025-10-08 14:13:48  [          ] (TCenter1.Destroy)Destroy Over
+2025-10-08 14:13:48  [          ] (TThreadTCPServerRsv.Destroy)Destroy Send Thread Over
+2025-10-08 14:13:54  [          ] File    : C:\Users\user\Desktop\RADAR-6600-FA\RadarATPTest.exe
+2025-10-08 14:13:54  [          ] Version : 1.0.3.4
+2025-10-08 14:13:54  [          ] (TCenter1.Create)Listen Port 砞 6312
+2025-10-08 14:13:54  [          ] (TCenter1.Create)Create Start
+2025-10-08 14:13:54  [          ] (TThreadTCPServerPCClient.ServerSocketListen)TCP/IP Server Listening with :6312
+2025-10-08 14:13:54  [          ] (TCenter1.Create)Create Over
+2025-10-08 14:13:55  [          ] (TThreadTCPServerPCClient.ServerSocketAccept)TCP/IP Client Accept - 192.168.3.3:6312
+2025-10-08 14:13:55  [          ] (TThreadTCPServerPCClient.ServerSocketGetThread)TCP/IP Client Get Thread - 192.168.3.3:59997
+2025-10-08 14:13:55  [          ] (TThreadTCPServerMainPCClient.Create)Create TCP Server Thread OK[192.168.3.3:59997]
+2025-10-08 14:13:55  [          ] (TThreadTCPServerPCClient.ServerSocketGetThread)TCP/IP Client Get Thread - 192.168.3.3:59997 OK
+2025-10-08 14:13:55  [          ] (TThreadTCPServerMainPCClient.ClientExecute)Execute Rsv Data Thread Start[192.168.3.3:59997]
+2025-10-08 14:13:55  [          ] (SajetTransStartType)Function Execute Over
+2025-10-08 14:13:55  [          ] (TThreadTCPServerMainPCClient.executeRsvData.checkLink)Link Remote Server[192.168.3.3:59997]
+2025-10-08 14:13:55  [          ] (TCenter1.onRsvRemoteData)Terminal Data - [G:4][D:3] On LineLine : ExtendStage : ExtendProcess : Extend_PDTerminal : Extend_PD_FA04========================================ATS ATE
+2025-10-08 14:14:15  [          ] SajetTransClose砆㊣
+2025-10-08 14:14:15  [          ] (TCenter1.Destroy)Destroy Start
+2025-10-08 14:14:15  [          ] (TThreadTCPServerPCClient.Destroy)Cloes TCP/IP Server Start
+2025-10-08 14:14:15  [          ] (TThreadTCPServerPCClient.ServerSocketClientDisconnect)TCP/IP Client Disconnect - 192.168.3.3:6312
+2025-10-08 14:14:15  [ERROR     ] (TThreadTCPServerSend.Execute.sendDataToRemote)Write error 6, 北絏礚
+2025-10-08 14:14:15  [ERROR     ] (TThreadTCPServerMainPCClient.ClientExecute.rsvDataFromSocket)Read error 6, 北絏礚[192.168.3.3:59997]
+2025-10-08 14:14:15  [TEST      ] (TThreadTCPServerPCClient.executeRsvData.checkLink)Show Form Connect
+2025-10-08 14:14:15  [          ] (TThreadTCPServerMainPCClient.ClientExecute)Execute Rsv Data Thread Over[192.168.3.3:59997]
+2025-10-08 14:14:15  [          ] (TThreadTCPServerMainPCClient.Destroy)Destroy TCP Server Thread Start[192.168.3.3:59997]
+2025-10-08 14:14:15  [          ] (TThreadTCPServerMainPCClient.Destroy)Destroy TCP Server Thread OK[192.168.3.3:59997]
+2025-10-08 14:14:15  [          ] (TThreadTCPServerSend.Destroy)Destroy Send Thread Start
+2025-10-08 14:14:15  [          ] (TThreadTCPServerSend.Destroy)Destroy Send Thread Over
+2025-10-08 14:14:15  [          ] (TThreadTCPServerPCClient.Destroy)Cloes TCP/IP Server Over
+2025-10-08 14:14:15  [          ] (TThreadTCPServerRsv.Destroy)Destroy Send Thread Start
+2025-10-08 14:14:15  [          ] (TCenter1.Destroy)Destroy Over
+2025-10-08 14:14:15  [          ] (TThreadTCPServerRsv.Destroy)Destroy Send Thread Over
+2025-10-08 14:14:21  [          ] File    : C:\Users\user\Desktop\RADAR-6600-FA\RadarATPTest.exe
+2025-10-08 14:14:21  [          ] Version : 1.0.3.4
+2025-10-08 14:14:21  [          ] (TCenter1.Create)Listen Port 砞 6312
+2025-10-08 14:14:21  [          ] (TCenter1.Create)Create Start
+2025-10-08 14:14:21  [          ] (TThreadTCPServerPCClient.ServerSocketListen)TCP/IP Server Listening with :6312
+2025-10-08 14:14:21  [          ] (TCenter1.Create)Create Over
+2025-10-08 14:14:22  [          ] (TThreadTCPServerPCClient.ServerSocketAccept)TCP/IP Client Accept - 192.168.3.3:6312
+2025-10-08 14:14:22  [          ] (TThreadTCPServerPCClient.ServerSocketGetThread)TCP/IP Client Get Thread - 192.168.3.3:60069
+2025-10-08 14:14:22  [          ] (TThreadTCPServerMainPCClient.Create)Create TCP Server Thread OK[192.168.3.3:60069]
+2025-10-08 14:14:22  [          ] (TThreadTCPServerPCClient.ServerSocketGetThread)TCP/IP Client Get Thread - 192.168.3.3:60069 OK
+2025-10-08 14:14:22  [          ] (TThreadTCPServerMainPCClient.ClientExecute)Execute Rsv Data Thread Start[192.168.3.3:60069]
+2025-10-08 14:14:23  [          ] (SajetTransStartType)Function Execute Over
+2025-10-08 14:14:23  [          ] (TThreadTCPServerMainPCClient.executeRsvData.checkLink)Link Remote Server[192.168.3.3:60069]
+2025-10-08 14:14:23  [          ] (TCenter1.onRsvRemoteData)Terminal Data - [G:4][D:3] On LineLine : ExtendStage : ExtendProcess : Extend_PDTerminal : Extend_PD_FA04========================================ATS ATE
+2025-10-08 14:17:09  [          ] SajetTransClose砆㊣
+2025-10-08 14:17:09  [          ] (TCenter1.Destroy)Destroy Start
+2025-10-08 14:17:09  [          ] (TThreadTCPServerPCClient.Destroy)Cloes TCP/IP Server Start
+2025-10-08 14:17:09  [          ] (TThreadTCPServerPCClient.ServerSocketClientDisconnect)TCP/IP Client Disconnect - 192.168.3.3:6312
+2025-10-08 14:17:09  [ERROR     ] (TThreadTCPServerSend.Execute.sendDataToRemote)Write error 6, 北絏礚
+2025-10-08 14:17:09  [ERROR     ] (TThreadTCPServerMainPCClient.ClientExecute.rsvDataFromSocket)Read error 6, 北絏礚[192.168.3.3:60069]
+2025-10-08 14:17:09  [TEST      ] (TThreadTCPServerPCClient.executeRsvData.checkLink)Show Form Connect
+2025-10-08 14:17:09  [          ] (TThreadTCPServerMainPCClient.ClientExecute)Execute Rsv Data Thread Over[192.168.3.3:60069]
+2025-10-08 14:17:09  [          ] (TThreadTCPServerMainPCClient.Destroy)Destroy TCP Server Thread Start[192.168.3.3:60069]
+2025-10-08 14:17:09  [          ] (TThreadTCPServerMainPCClient.Destroy)Destroy TCP Server Thread OK[192.168.3.3:60069]
+2025-10-08 14:17:09  [          ] (TThreadTCPServerSend.Destroy)Destroy Send Thread Start
+2025-10-08 14:17:09  [          ] (TThreadTCPServerSend.Destroy)Destroy Send Thread Over
+2025-10-08 14:17:09  [          ] (TThreadTCPServerPCClient.Destroy)Cloes TCP/IP Server Over
+2025-10-08 14:17:09  [          ] (TCenter1.Destroy)Destroy Over
+2025-10-08 14:17:09  [          ] (TThreadTCPServerRsv.Destroy)Destroy Send Thread Start
+2025-10-08 14:17:09  [          ] (TThreadTCPServerRsv.Destroy)Destroy Send Thread Over
+2025-10-08 14:17:36  [          ] File    : C:\Users\user\Desktop\RADAR-6600-FA\RadarATPTest.exe
+2025-10-08 14:17:36  [          ] Version : 1.0.3.4
+2025-10-08 14:17:36  [          ] (TCenter1.Create)Listen Port 砞 6312
+2025-10-08 14:17:36  [          ] (TCenter1.Create)Create Start
+2025-10-08 14:17:36  [          ] (TThreadTCPServerPCClient.ServerSocketListen)TCP/IP Server Listening with :6312
+2025-10-08 14:17:36  [          ] (TCenter1.Create)Create Over
+2025-10-08 14:17:39  [          ] (TThreadTCPServerPCClient.ServerSocketAccept)TCP/IP Client Accept - 192.168.3.3:6312
+2025-10-08 14:17:39  [          ] (TThreadTCPServerPCClient.ServerSocketGetThread)TCP/IP Client Get Thread - 192.168.3.3:60559
+2025-10-08 14:17:39  [          ] (TThreadTCPServerMainPCClient.Create)Create TCP Server Thread OK[192.168.3.3:60559]
+2025-10-08 14:17:39  [          ] (TThreadTCPServerPCClient.ServerSocketGetThread)TCP/IP Client Get Thread - 192.168.3.3:60559 OK
+2025-10-08 14:17:39  [          ] (TThreadTCPServerMainPCClient.ClientExecute)Execute Rsv Data Thread Start[192.168.3.3:60559]
+2025-10-08 14:17:39  [          ] (SajetTransStartType)Function Execute Over
+2025-10-08 14:17:39  [          ] (TThreadTCPServerMainPCClient.executeRsvData.checkLink)Link Remote Server[192.168.3.3:60559]
+2025-10-08 14:17:39  [          ] (TCenter1.onRsvRemoteData)Terminal Data - [G:4][D:3] On LineLine : ExtendStage : ExtendProcess : Extend_PDTerminal : Extend_PD_FA04========================================ATS ATE
+2025-10-08 14:40:00  [          ] SajetTransClose砆㊣
+2025-10-08 14:40:00  [          ] (TCenter1.Destroy)Destroy Start
+2025-10-08 14:40:00  [          ] (TThreadTCPServerPCClient.Destroy)Cloes TCP/IP Server Start
+2025-10-08 14:40:00  [          ] (TThreadTCPServerPCClient.ServerSocketClientDisconnect)TCP/IP Client Disconnect - 192.168.3.3:6312
+2025-10-08 14:40:00  [ERROR     ] (TThreadTCPServerSend.Execute.sendDataToRemote)Write error 6, 北絏礚
+2025-10-08 14:40:00  [ERROR     ] (TThreadTCPServerMainPCClient.ClientExecute.rsvDataFromSocket)Read error 6, 北絏礚[192.168.3.3:60559]
+2025-10-08 14:40:00  [TEST      ] (TThreadTCPServerPCClient.executeRsvData.checkLink)Show Form Connect
+2025-10-08 14:40:00  [          ] (TThreadTCPServerMainPCClient.ClientExecute)Execute Rsv Data Thread Over[192.168.3.3:60559]
+2025-10-08 14:40:00  [          ] (TThreadTCPServerMainPCClient.Destroy)Destroy TCP Server Thread Start[192.168.3.3:60559]
+2025-10-08 14:40:00  [          ] (TThreadTCPServerMainPCClient.Destroy)Destroy TCP Server Thread OK[192.168.3.3:60559]
+2025-10-08 14:40:00  [          ] (TThreadTCPServerSend.Destroy)Destroy Send Thread Start
+2025-10-08 14:40:00  [          ] (TThreadTCPServerSend.Destroy)Destroy Send Thread Over
+2025-10-08 14:40:00  [          ] (TThreadTCPServerPCClient.Destroy)Cloes TCP/IP Server Over
+2025-10-08 14:40:00  [          ] (TCenter1.Destroy)Destroy Over
+2025-10-08 14:40:00  [          ] (TThreadTCPServerRsv.Destroy)Destroy Send Thread Start
+2025-10-08 14:40:00  [          ] (TThreadTCPServerRsv.Destroy)Destroy Send Thread Over
+2025-10-08 14:43:06  [          ] File    : C:\Users\user\Desktop\RADAR-6600-FA\RadarATPTest.exe
+2025-10-08 14:43:06  [          ] Version : 1.0.3.4
+2025-10-08 14:43:06  [          ] (TCenter1.Create)Listen Port 砞 6312
+2025-10-08 14:43:06  [          ] (TCenter1.Create)Create Start
+2025-10-08 14:43:06  [          ] (TThreadTCPServerPCClient.ServerSocketListen)TCP/IP Server Listening with :6312
+2025-10-08 14:43:06  [          ] (TCenter1.Create)Create Over
+2025-10-08 14:43:08  [          ] (TThreadTCPServerPCClient.ServerSocketAccept)TCP/IP Client Accept - 192.168.3.3:6312
+2025-10-08 14:43:08  [          ] (TThreadTCPServerPCClient.ServerSocketGetThread)TCP/IP Client Get Thread - 192.168.3.3:64298
+2025-10-08 14:43:08  [          ] (TThreadTCPServerMainPCClient.Create)Create TCP Server Thread OK[192.168.3.3:64298]
+2025-10-08 14:43:08  [          ] (TThreadTCPServerPCClient.ServerSocketGetThread)TCP/IP Client Get Thread - 192.168.3.3:64298 OK
+2025-10-08 14:43:08  [          ] (TThreadTCPServerMainPCClient.ClientExecute)Execute Rsv Data Thread Start[192.168.3.3:64298]
+2025-10-08 14:43:09  [          ] (SajetTransStartType)Function Execute Over
+2025-10-08 14:43:09  [          ] (TThreadTCPServerMainPCClient.executeRsvData.checkLink)Link Remote Server[192.168.3.3:64298]
+2025-10-08 14:43:09  [          ] (TCenter1.onRsvRemoteData)Terminal Data - [G:4][D:3] On LineLine : ExtendStage : ExtendProcess : Extend_PDTerminal : Extend_PD_FA04========================================ATS ATE

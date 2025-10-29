@@ -1,0 +1,30 @@
+2025-10-07 12:01:20  [          ] File    : C:\Users\Minh.Nguyen\Desktop\6600PRoject\RADAR6600ATP\Release\RadarATPTest.exe
+2025-10-07 12:01:20  [          ] Version : 1.0.3.4
+2025-10-07 12:01:20  [          ] (TCenter1.Create)Create Start
+2025-10-07 12:01:21  [          ] (TThreadTCPServerPCClient.ServerSocketListen)TCP/IP Server Listening with :6211
+2025-10-07 12:01:21  [          ] (TCenter1.Create)Create Over
+2025-10-07 12:01:21  [          ] (SajetTransStartType)Function Execute Over
+2025-10-07 12:22:50  [          ] File    : C:\Users\Minh.Nguyen\Desktop\6600PRoject\RADAR6600ATP\Release\RadarATPTest.exe
+2025-10-07 12:22:50  [          ] Version : 1.0.3.4
+2025-10-07 12:22:50  [          ] (TCenter1.Create)Create Start
+2025-10-07 12:22:51  [          ] (TThreadTCPServerPCClient.ServerSocketListen)TCP/IP Server Listening with :6211
+2025-10-07 12:22:51  [          ] (TCenter1.Create)Create Over
+2025-10-07 12:22:51  [          ] (SajetTransStartType)Function Execute Over
+2025-10-07 12:27:09  [          ] File    : C:\Users\Minh.Nguyen\Desktop\6600PRoject\RADAR6600ATP\Release\RadarATPTest.exe
+2025-10-07 12:27:09  [          ] Version : 1.0.3.4
+2025-10-07 12:27:09  [          ] (TCenter1.Create)Create Start
+2025-10-07 12:27:10  [          ] (TThreadTCPServerPCClient.ServerSocketListen)TCP/IP Server Listening with :6211
+2025-10-07 12:27:10  [          ] (TCenter1.Create)Create Over
+2025-10-07 12:27:10  [          ] (SajetTransStartType)Function Execute Over
+2025-10-07 12:32:43  [          ] File    : C:\Users\Minh.Nguyen\Desktop\6600PRoject\RADAR6600ATP\Release\RadarATPTest.exe
+2025-10-07 12:32:43  [          ] Version : 1.0.3.4
+2025-10-07 12:32:43  [          ] (TCenter1.Create)Create Start
+2025-10-07 12:32:45  [          ] (TThreadTCPServerPCClient.ServerSocketListen)TCP/IP Server Listening with :6211
+2025-10-07 12:32:45  [          ] (TCenter1.Create)Create Over
+2025-10-07 12:32:45  [          ] (SajetTransStartType)Function Execute Over
+2025-10-07 12:35:49  [          ] (TCenter1.Destroy)Destroy Start
+2025-10-07 12:35:49  [          ] (TThreadTCPServerPCClient.Destroy)Cloes TCP/IP Server Start
+2025-10-07 12:35:49  [          ] (TThreadTCPServerPCClient.Destroy)Cloes TCP/IP Server Over
+2025-10-07 12:35:49  [          ] (TThreadTCPServerRsv.Destroy)Destroy Send Thread Start
+2025-10-07 12:35:49  [          ] (TCenter1.Destroy)Destroy Over
+2025-10-07 12:35:49  [          ] (TThreadTCPServerRsv.Destroy)Destroy Send Thread Over

@@ -1,0 +1,54 @@
+2025-10-09 11:04:22  [          ] (SajetTransferData)Function Execute Start [P:4][C:1][L:21][Data:12_SA_FT01;20020816A;]
+2025-10-09 11:04:22  [          ] (SajetTransferData)Command Data - 【1】12_SA_FT01;20020816A;
+2025-10-09 11:04:22  [          ] (TThreadTCPServerMainPCClient.sendDataToRemote)Add Send Data[P:4][Data:1;12_SA_FT01;20020816A;][192.168.3.3:51511]
+2025-10-09 11:04:22  [          ] (TCenter1.onRsvRemoteData)Rsv Feedback Data : OK;OK;
+2025-10-09 11:04:22  [          ] (SajetTransferData)Command Data Result - 【1】OK;OK;
+2025-10-09 11:04:22  [          ] (SajetTransferData)Exexecute Result=TRUE
+2025-10-09 11:04:25  [          ] (SajetTransferData)Function Execute Start [P:4][C:2][L:26][Data:12_SA_FT01;S001906R5A0013;]
+2025-10-09 11:04:25  [          ] (SajetTransferData)Command Data - 【2】12_SA_FT01;S001906R5A0013;
+2025-10-09 11:04:25  [          ] (TThreadTCPServerMainPCClient.sendDataToRemote)Add Send Data[P:4][Data:2;12_SA_FT01;S001906R5A0013;][192.168.3.3:51511]
+2025-10-09 11:04:25  [          ] (TCenter1.onRsvRemoteData)Rsv Feedback Data : OK;OK;
+2025-10-09 11:04:25  [          ] (SajetTransferData)Command Data Result - 【2】OK;OK;
+2025-10-09 11:04:25  [          ] (SajetTransferData)Exexecute Result=TRUE
+2025-10-09 11:26:43  [          ] File    : C:\Users\user\Desktop\RADAR-6600-FA - SRR\RadarATPTest.exe
+2025-10-09 11:26:43  [          ] Version : 1.0.3.4
+2025-10-09 11:26:43  [          ] (TCenter1.Create)Listen Port 設為 6312
+2025-10-09 11:26:43  [          ] (TCenter1.Create)Create Start
+2025-10-09 11:26:43  [          ] (TThreadTCPServerPCClient.ServerSocketListen)TCP/IP Server Listening with :6312
+2025-10-09 11:26:43  [          ] (TCenter1.Create)Create Over
+2025-10-09 11:26:51  [          ] (TThreadTCPServerPCClient.ServerSocketAccept)TCP/IP Client Accept - 192.168.3.3:6312
+2025-10-09 11:26:51  [          ] (TThreadTCPServerPCClient.ServerSocketGetThread)TCP/IP Client Get Thread - 192.168.3.3:55908
+2025-10-09 11:26:51  [          ] (TThreadTCPServerMainPCClient.Create)Create TCP Server Thread OK[192.168.3.3:55908]
+2025-10-09 11:26:51  [          ] (TThreadTCPServerPCClient.ServerSocketGetThread)TCP/IP Client Get Thread - 192.168.3.3:55908 OK
+2025-10-09 11:26:51  [          ] (TThreadTCPServerMainPCClient.ClientExecute)Execute Rsv Data Thread Start[192.168.3.3:55908]
+2025-10-09 11:26:51  [          ] (TThreadTCPServerMainPCClient.executeRsvData.checkLink)Link Remote Server[192.168.3.3:55908]
+2025-10-09 11:26:51  [          ] (SajetTransStartType)Function Execute Over
+2025-10-09 11:26:51  [          ] (TCenter1.onRsvRemoteData)Terminal Data - [G:4][D:3] On LineLine : ExtendStage : ExtendProcess : Extend_PDTerminal : Extend_PD_FA04========================================ATS ATE
+2025-10-09 11:34:30  [          ] File    : C:\Users\user\Desktop\RADAR-6600-FA - SRR\RadarATPTest.exe
+2025-10-09 11:34:30  [          ] Version : 1.0.3.4
+2025-10-09 11:34:30  [          ] (TCenter1.Create)Listen Port 設為 6312
+2025-10-09 11:34:30  [          ] (TCenter1.Create)Create Start
+2025-10-09 11:34:30  [          ] (TThreadTCPServerPCClient.ServerSocketListen)TCP/IP Server Listening with :6312
+2025-10-09 11:34:30  [          ] (TCenter1.Create)Create Over
+2025-10-09 11:34:38  [          ] (TThreadTCPServerPCClient.ServerSocketAccept)TCP/IP Client Accept - 192.168.3.3:6312
+2025-10-09 11:34:38  [          ] (TThreadTCPServerPCClient.ServerSocketGetThread)TCP/IP Client Get Thread - 192.168.3.3:57074
+2025-10-09 11:34:38  [          ] (TThreadTCPServerMainPCClient.Create)Create TCP Server Thread OK[192.168.3.3:57074]
+2025-10-09 11:34:38  [          ] (TThreadTCPServerPCClient.ServerSocketGetThread)TCP/IP Client Get Thread - 192.168.3.3:57074 OK
+2025-10-09 11:34:38  [          ] (TThreadTCPServerMainPCClient.ClientExecute)Execute Rsv Data Thread Start[192.168.3.3:57074]
+2025-10-09 11:34:39  [          ] (SajetTransStartType)Function Execute Over
+2025-10-09 11:34:39  [          ] (TThreadTCPServerMainPCClient.executeRsvData.checkLink)Link Remote Server[192.168.3.3:57074]
+2025-10-09 11:34:39  [          ] (TCenter1.onRsvRemoteData)Terminal Data - [G:4][D:3] On LineLine : ExtendStage : ExtendProcess : Extend_PDTerminal : Extend_PD_FA04========================================ATS ATE
+2025-10-09 11:37:04  [          ] File    : C:\Users\user\Desktop\RADAR-6600-FA - SRR\RadarATPTest.exe
+2025-10-09 11:37:04  [          ] Version : 1.0.3.4
+2025-10-09 11:37:04  [          ] (TCenter1.Create)Listen Port 設為 6312
+2025-10-09 11:37:04  [          ] (TCenter1.Create)Create Start
+2025-10-09 11:37:04  [          ] (TThreadTCPServerPCClient.ServerSocketListen)TCP/IP Server Listening with :6312
+2025-10-09 11:37:04  [          ] (TCenter1.Create)Create Over
+2025-10-09 11:37:05  [          ] (TThreadTCPServerPCClient.ServerSocketAccept)TCP/IP Client Accept - 192.168.3.3:6312
+2025-10-09 11:37:05  [          ] (TThreadTCPServerPCClient.ServerSocketGetThread)TCP/IP Client Get Thread - 192.168.3.3:57432
+2025-10-09 11:37:05  [          ] (TThreadTCPServerMainPCClient.Create)Create TCP Server Thread OK[192.168.3.3:57432]
+2025-10-09 11:37:05  [          ] (TThreadTCPServerPCClient.ServerSocketGetThread)TCP/IP Client Get Thread - 192.168.3.3:57432 OK
+2025-10-09 11:37:05  [          ] (TThreadTCPServerMainPCClient.ClientExecute)Execute Rsv Data Thread Start[192.168.3.3:57432]
+2025-10-09 11:37:05  [          ] (TThreadTCPServerMainPCClient.executeRsvData.checkLink)Link Remote Server[192.168.3.3:57432]
+2025-10-09 11:37:05  [          ] (SajetTransStartType)Function Execute Over
+2025-10-09 11:37:05  [          ] (TCenter1.onRsvRemoteData)Terminal Data - [G:4][D:3] On LineLine : ExtendStage : ExtendProcess : Extend_PDTerminal : Extend_PD_FA04========================================ATS ATE

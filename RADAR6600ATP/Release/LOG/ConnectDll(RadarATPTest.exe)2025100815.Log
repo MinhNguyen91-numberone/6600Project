@@ -1,0 +1,18 @@
+2025-10-08 15:00:49  [          ] File    : C:\Users\Minh.Nguyen\Desktop\6600PRoject\RADAR6600ATP\Release\RadarATPTest.exe
+2025-10-08 15:00:49  [          ] Version : 1.0.3.4
+2025-10-08 15:00:49  [          ] (TCenter1.Create)Create Start
+2025-10-08 15:00:49  [          ] (TThreadTCPServerPCClient.ServerSocketListen)TCP/IP Server Listening with :6211
+2025-10-08 15:00:49  [          ] (TCenter1.Create)Create Over
+2025-10-08 15:00:49  [          ] (SajetTransStartType)Function Execute Over
+2025-10-08 15:32:11  [          ] File    : C:\Users\Minh.Nguyen\Desktop\6600PRoject\RADAR6600ATP\Release\RadarATPTest.exe
+2025-10-08 15:32:11  [          ] Version : 1.0.3.4
+2025-10-08 15:32:11  [          ] (TCenter1.Create)Create Start
+2025-10-08 15:32:11  [ERROR     ] (TThreadTCPServerPCClient.Create)Windows socket error: Only one usage of each socket address (protocol/network address/port) is normally permitted (10048), on API 'bind'
+2025-10-08 15:32:11  [          ] (TCenter1.Create)Create Over
+2025-10-08 15:32:11  [          ] (SajetTransStartType)Function Execute Over
+2025-10-08 15:41:14  [          ] (TCenter1.Destroy)Destroy Start
+2025-10-08 15:41:14  [          ] (TThreadTCPServerPCClient.Destroy)Cloes TCP/IP Server Start
+2025-10-08 15:41:14  [          ] (TThreadTCPServerPCClient.Destroy)Cloes TCP/IP Server Over
+2025-10-08 15:41:14  [          ] (TCenter1.Destroy)Destroy Over
+2025-10-08 15:41:14  [          ] (TThreadTCPServerRsv.Destroy)Destroy Send Thread Start
+2025-10-08 15:41:14  [          ] (TThreadTCPServerRsv.Destroy)Destroy Send Thread Over

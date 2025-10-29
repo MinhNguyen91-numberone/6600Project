@@ -1,0 +1,347 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#ifndef APSTUDIO_INVOKED
+#include "targetver.h"
+#endif
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Chinese (Traditional, Taiwan) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_CHT)
+LANGUAGE LANG_CHINESE, SUBLANG_CHINESE_TRADITIONAL
+#pragma code_page(950)
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#ifndef APSTUDIO_INVOKED\r\n"
+    "#include ""targetver.h""\r\n"
+    "#endif\r\n"
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)\r\n"
+    "LANGUAGE 9, 1\r\n"
+    "#pragma code_page(1252)\r\n"
+    "#include ""res\\RadarATPTest.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""afxres.rc""     // Standard components\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON                    "res\\RadarATPTest.ico"
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_MENU_MAIN MENU
+BEGIN
+    POPUP "&File"
+    BEGIN
+        MENUITEM "&Open config file...",        ID_FILE_OPENCONFIGFILE
+        MENUITEM SEPARATOR
+        MENUITEM "&Exit",                       ID_FILE_EXIT
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_BITMAP_FAIL         BITMAP                  "res\\fail.bmp"
+
+IDB_BITMAP_PASS         BITMAP                  "res\\pass.bmp"
+
+#endif    // Chinese (Traditional, Taiwan) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+/////////////////////////////////////////////////////////////////////////////
+// English (United States) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_Radar_DIALOG DIALOGEX 0, 0, 513, 261
+STYLE DS_ABSALIGN | DS_SETFONT | DS_3DLOOK | DS_FIXEDSYS | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+EXSTYLE WS_EX_APPWINDOW
+FONT 14, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    EDITTEXT        IDC_EDIT_STATION,43,2,89,12,ES_AUTOHSCROLL | NOT WS_TABSTOP
+    EDITTEXT        IDC_EDIT_TESTER,185,2,96,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_SERIAL_NUMBER,334,108,69,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "START",IDC_BUTTON_START,449,5,61,21
+    CONTROL         "G.S",IDC_CHKGS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,358,6,24,8
+    LTEXT           "SN1",IDC_STATIC_SERIAL_NUMBER,318,109,14,8
+    LTEXT           "Station",IDC_STATIC_STATION,9,4,33,9
+    LTEXT           "Tester",IDC_STATIC_TESTER,158,4,26,9
+    LTEXT           "",IDC_STATIC_TIMER,383,5,31,11,WS_BORDER
+    PUSHBUTTON      "",IDC_BUTTON_AUTO_FILL_TEST_DATA,0,6,7,15,0,WS_EX_TRANSPARENT
+    LTEXT           "ECU1",IDC_STATIC,320,143,18,8
+    LTEXT           "Meter1",IDC_STATIC,320,187,24,8
+    LTEXT           "",IDC_STATIC_CURRENT_TEST_ITEM,338,31,106,8,WS_BORDER
+    LTEXT           "",IDC_STATIC_TEST_PROGRESS,485,31,25,8,WS_BORDER
+    LTEXT           "Now",IDC_STATIC_NOW,319,31,16,8
+    CONTROL         "",IDC_PROGRESS_TEST,"msctls_progress32",WS_BORDER,450,31,31,8
+    LTEXT           "OP tip!",IDC_STATIC_OPERATING_TIP,318,43,192,13,WS_BORDER
+    GROUPBOX        "COM port setting",IDC_STATIC,314,133,196,121
+    COMBOBOX        IDC_COMBO_AT_COM,319,152,29,30,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_METER_COM,319,196,29,30,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "XML",IDC_STATIC,9,16,14,8
+    CONTROL         "",IDC_LIST_TEST_ITEMS,"SysListView32",LVS_REPORT | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,1,29,155,121,WS_EX_STATICEDGE
+    COMBOBOX        IDC_COMBO1,43,16,64,30,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_EDIT_SERIAL_NUMBER2,334,121,69,12,ES_AUTOHSCROLL | NOT WS_VISIBLE
+    LTEXT           "SN2",IDC_STATIC_SERIAL_NUMBER2,318,123,14,8
+    EDITTEXT        IDC_EDIT_SERIAL_NUMBER3,425,108,69,12,ES_AUTOHSCROLL | NOT WS_VISIBLE
+    LTEXT           "SN3",IDC_STATIC_SERIAL_NUMBER3,409,109,14,8
+    EDITTEXT        IDC_EDIT_SERIAL_NUMBER4,425,121,69,12,ES_AUTOHSCROLL | NOT WS_VISIBLE
+    LTEXT           "SN4",IDC_STATIC_SERIAL_NUMBER4,409,123,14,8
+    LTEXT           "ECU2",IDC_STATIC_AT2,366,143,18,8
+    COMBOBOX        IDC_COMBO_AT_COM2,365,152,29,30,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "ECU3",IDC_STATIC_AT3,419,143,18,8
+    COMBOBOX        IDC_COMBO_AT_COM3,418,152,29,30,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "ECU4",IDC_STATIC_AT4,456,143,18,8
+    COMBOBOX        IDC_COMBO_AT_COM4,455,152,29,30,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Meter2",IDC_STATIC_METER2,366,187,29,8
+    COMBOBOX        IDC_COMBO_METER_COM2,365,196,29,30,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Meter3",IDC_STATIC_METER3,419,187,31,8
+    COMBOBOX        IDC_COMBO_METER_COM3,418,196,29,30,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Meter4",IDC_STATIC_METER4,456,187,24,8
+    COMBOBOX        IDC_COMBO_METER_COM4,456,196,29,30,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "",IDC_STATIC_TIMER2,383,17,31,11,WS_BORDER
+    LTEXT           "",IDC_STATIC_TIMER3,415,5,31,11,WS_BORDER
+    LTEXT           "",IDC_STATIC_TIMER4,415,17,31,11,WS_BORDER
+    LTEXT           "",IDC_STATIC_TIMER5,351,17,31,11,WS_BORDER
+    EDITTEXT        IDC_EDIT_MES_MESSAGE,318,59,192,42,ES_MULTILINE | ES_AUTOHSCROLL | ES_READONLY | WS_VSCROLL
+    COMBOBOX        IDC_COMBO_RADAR_COM,319,218,29,30,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Radar2",IDC_STATIC_METER5,366,209,29,8
+    COMBOBOX        IDC_COMBO_RADAR_COM2,365,218,29,30,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Radar3",IDC_STATIC_METER6,419,209,31,8
+    COMBOBOX        IDC_COMBO_RADAR_COM3,418,218,29,30,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Radar4",IDC_STATIC_METER7,456,209,25,8
+    COMBOBOX        IDC_COMBO_RADAR_COM4,456,218,29,30,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "",IDC_LIST_TEST_ITEMS4,"SysListView32",LVS_REPORT | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,156,149,158,112,WS_EX_STATICEDGE
+    CONTROL         "",IDC_LIST_TEST_ITEMS3,"SysListView32",LVS_REPORT | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,156,29,159,120,WS_EX_STATICEDGE
+    CONTROL         "",IDC_LIST_TEST_ITEMS2,"SysListView32",LVS_REPORT | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,1,149,155,112,WS_EX_STATICEDGE
+    PUSHBUTTON      "CHECK",IDC_BUTTON2,442,85,58,12
+    LTEXT           "Radar1",IDC_STATIC,320,209,25,8
+    LTEXT           "Arduino1",IDC_STATIC,320,165,36,8
+    LTEXT           "Arduino2",IDC_STATIC_ARDUINO2,366,165,36,8
+    COMBOBOX        IDC_COMBO_ARDUINO_COM4,455,174,29,30,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Arduino4",IDC_STATIC_ARDUINO4,456,165,36,8
+    COMBOBOX        IDC_COMBO_ARDUINO_COM3,418,174,29,30,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Arduino3",IDC_STATIC_ARDUINO3,419,165,36,8
+    COMBOBOX        IDC_COMBO_ARDUINO_COM2,365,174,29,30,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_ARDUINO_COM,319,174,29,30,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "P1",IDC_P1,110,14,25,15
+    PUSHBUTTON      "F1",IDC_F1,136,14,25,15
+    PUSHBUTTON      "P2",IDC_P2,162,14,25,15
+    PUSHBUTTON      "F2",IDC_F2,187,14,26,15
+    PUSHBUTTON      "P3",IDC_P3,213,14,25,15
+    PUSHBUTTON      "F3",IDC_F3,239,14,26,15
+    PUSHBUTTON      "P4",IDC_P4,265,14,25,15
+    PUSHBUTTON      "F4",IDC_F4,290,14,25,15
+END
+
+IDD_SERIAL_DIALOG1 DIALOGEX 0, 0, 310, 121
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Input SN Dialog"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,199,100,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,253,100,50,14
+    EDITTEXT        IDC_EDIT_SN_TEXT,102,40,152,23,ES_AUTOHSCROLL
+    LTEXT           "Serial Number",IDC_STATIC,24,42,69,21
+END
+
+IDD_CONTROL_TEST_BUZZEL DIALOGEX 0, 0, 637, 254
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Dialog"
+FONT 10, "Microsoft Sans Serif", 700, 0, 0x0
+BEGIN
+    GROUPBOX        "Click Start for Start ",IDC_STATIC,58,22,572,81
+    PUSHBUTTON      "START1",IDC_START1,102,62,66,28
+    PUSHBUTTON      "START2",IDC_START2,251,63,69,28
+    PUSHBUTTON      "START3",IDC_START3,393,62,69,28
+    PUSHBUTTON      "START4",IDC_START4,522,62,75,26
+    GROUPBOX        "OP Select Pass/Fail",IDC_STATIC,38,121,592,74
+    PUSHBUTTON      "PASS1",IDC_BUTTON_PASS1,80,138,53,26
+    PUSHBUTTON      "FAIL1",IDC_BUTTON_FAILED1,140,138,49,26
+    PUSHBUTTON      "PASS2",IDC_BUTTON_PASS2,228,138,52,26
+    PUSHBUTTON      "FAIL2",IDC_BUTTON_FAILED2,285,138,51,26
+    PUSHBUTTON      "PASS3",IDC_BUTTON_PASS3,371,137,53,26
+    PUSHBUTTON      "FAIL3",IDC_BUTTON_FAILED3,428,137,51,26
+    PUSHBUTTON      "PASS4",IDC_BUTTON_PASS4,506,138,55,26
+    PUSHBUTTON      "FAIL4",IDC_BUTTON_FAILED4,563,138,52,26
+    PUSHBUTTON      "OK",IDC_OK_BUTTON,552,224,50,14
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO
+BEGIN
+    IDD_Radar_DIALOG, DIALOG
+    BEGIN
+        RIGHTMARGIN, 510
+        TOPMARGIN, 6
+        HORZGUIDE, 2
+    END
+
+    IDD_SERIAL_DIALOG1, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 303
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 114
+    END
+
+    IDD_CONTROL_TEST_BUZZEL, DIALOG
+    BEGIN
+        LEFTMARGIN, 29
+        RIGHTMARGIN, 630
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 247
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,3,4
+ PRODUCTVERSION 1,0,3,4
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904e4"
+        BEGIN
+            VALUE "CompanyName", "RoyalTek"
+            VALUE "FileDescription", "Radar ATP"
+            VALUE "FileVersion", "2.0.5.10"
+            VALUE "InternalName", "RadarATPTest.exe"
+            VALUE "LegalCopyright", " (c) RoyalTek.  All rights reserved."
+            VALUE "OriginalFilename", "RadarATPTest.exe"
+            VALUE "ProductName", "Radar ATP"
+            VALUE "ProductVersion", "2.0.5.10"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1252
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// AFX_DIALOG_LAYOUT
+//
+
+IDD_Radar_DIALOG AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+IDD_SERIAL_DIALOG1 AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+IDD_CONTROL_TEST_BUZZEL AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+#endif    // English (United States) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE 9, 1
+#pragma code_page(1252)
+#include "res\RadarATPTest.rc2"  // non-Microsoft Visual C++ edited resources
+#include "afxres.rc"     // Standard components
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

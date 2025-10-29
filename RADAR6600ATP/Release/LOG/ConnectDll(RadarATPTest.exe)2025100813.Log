@@ -1,0 +1,42 @@
+2025-10-08 13:09:12  [          ] (TCenter1.Destroy)Destroy Start
+2025-10-08 13:09:12  [          ] (TThreadTCPServerPCClient.Destroy)Cloes TCP/IP Server Start
+2025-10-08 13:09:12  [          ] (TThreadTCPServerPCClient.Destroy)Cloes TCP/IP Server Over
+2025-10-08 13:09:12  [          ] (TCenter1.Destroy)Destroy Over
+2025-10-08 13:09:12  [          ] (TThreadTCPServerRsv.Destroy)Destroy Send Thread Start
+2025-10-08 13:09:12  [          ] (TThreadTCPServerRsv.Destroy)Destroy Send Thread Over
+2025-10-08 13:27:39  [          ] File    : C:\Users\Minh.Nguyen\Desktop\6600PRoject\RADAR6600ATP\Release\RadarATPTest.exe
+2025-10-08 13:27:39  [          ] Version : 1.0.3.4
+2025-10-08 13:27:39  [          ] (TCenter1.Create)Create Start
+2025-10-08 13:27:39  [          ] (TThreadTCPServerPCClient.ServerSocketListen)TCP/IP Server Listening with :6211
+2025-10-08 13:27:39  [          ] (TCenter1.Create)Create Over
+2025-10-08 13:27:39  [          ] (SajetTransStartType)Function Execute Over
+2025-10-08 13:41:21  [          ] File    : C:\Users\Minh.Nguyen\Desktop\6600PRoject\RADAR6600ATP\Release\RadarATPTest.exe
+2025-10-08 13:41:21  [          ] Version : 1.0.3.4
+2025-10-08 13:41:21  [          ] (TCenter1.Create)Create Start
+2025-10-08 13:41:21  [          ] (TThreadTCPServerPCClient.ServerSocketListen)TCP/IP Server Listening with :6211
+2025-10-08 13:41:21  [          ] (TCenter1.Create)Create Over
+2025-10-08 13:41:21  [          ] (SajetTransStartType)Function Execute Over
+2025-10-08 13:49:46  [          ] File    : C:\Users\Minh.Nguyen\Desktop\6600PRoject\RADAR6600ATP\Release\RadarATPTest.exe
+2025-10-08 13:49:46  [          ] Version : 1.0.3.4
+2025-10-08 13:49:46  [          ] (TCenter1.Create)Create Start
+2025-10-08 13:49:46  [          ] (TThreadTCPServerPCClient.ServerSocketListen)TCP/IP Server Listening with :6211
+2025-10-08 13:49:46  [          ] (TCenter1.Create)Create Over
+2025-10-08 13:49:46  [          ] (SajetTransStartType)Function Execute Over
+2025-10-08 13:49:52  [          ] (TCenter1.Destroy)Destroy Start
+2025-10-08 13:49:52  [          ] (TThreadTCPServerPCClient.Destroy)Cloes TCP/IP Server Start
+2025-10-08 13:49:52  [          ] (TThreadTCPServerPCClient.Destroy)Cloes TCP/IP Server Over
+2025-10-08 13:49:52  [          ] (TCenter1.Destroy)Destroy Over
+2025-10-08 13:49:52  [          ] (TThreadTCPServerRsv.Destroy)Destroy Send Thread Start
+2025-10-08 13:49:52  [          ] (TThreadTCPServerRsv.Destroy)Destroy Send Thread Over
+2025-10-08 13:49:57  [          ] File    : C:\Users\Minh.Nguyen\Desktop\6600PRoject\RADAR6600ATP\Release\RadarATPTest.exe
+2025-10-08 13:49:57  [          ] Version : 1.0.3.4
+2025-10-08 13:49:57  [          ] (TCenter1.Create)Create Start
+2025-10-08 13:49:57  [          ] (TThreadTCPServerPCClient.ServerSocketListen)TCP/IP Server Listening with :6211
+2025-10-08 13:49:57  [          ] (TCenter1.Create)Create Over
+2025-10-08 13:49:57  [          ] (SajetTransStartType)Function Execute Over
+2025-10-08 13:55:44  [          ] File    : C:\Users\Minh.Nguyen\Desktop\6600PRoject\RADAR6600ATP\Release\RadarATPTest.exe
+2025-10-08 13:55:44  [          ] Version : 1.0.3.4
+2025-10-08 13:55:44  [          ] (TCenter1.Create)Create Start
+2025-10-08 13:55:44  [          ] (TThreadTCPServerPCClient.ServerSocketListen)TCP/IP Server Listening with :6211
+2025-10-08 13:55:44  [          ] (TCenter1.Create)Create Over
+2025-10-08 13:55:44  [          ] (SajetTransStartType)Function Execute Over

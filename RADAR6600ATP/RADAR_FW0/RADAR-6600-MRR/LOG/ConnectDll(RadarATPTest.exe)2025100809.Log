@@ -1,0 +1,14 @@
+2025-10-08 09:48:19  [          ] File    : C:\Users\Minh.Nguyen\Downloads\6600_RELEASE\RADAR-6600-MRR\RadarATPTest.exe
+2025-10-08 09:48:19  [          ] Version : 1.0.3.4
+2025-10-08 09:48:19  [          ] (TCenter1.Create)Listen Port ³]¬° 6312
+2025-10-08 09:48:19  [          ] (TCenter1.Create)Create Start
+2025-10-08 09:48:20  [          ] (TThreadTCPServerPCClient.ServerSocketListen)TCP/IP Server Listening with :6312
+2025-10-08 09:48:20  [          ] (TCenter1.Create)Create Over
+2025-10-08 09:48:30  [ERROR     ] (SajetTransStartType)No Server Connected
+2025-10-08 09:48:36  [          ] SajetTransClose³Q©I¥s
+2025-10-08 09:48:36  [          ] (TCenter1.Destroy)Destroy Start
+2025-10-08 09:48:36  [          ] (TThreadTCPServerPCClient.Destroy)Cloes TCP/IP Server Start
+2025-10-08 09:48:36  [          ] (TThreadTCPServerPCClient.Destroy)Cloes TCP/IP Server Over
+2025-10-08 09:48:36  [          ] (TThreadTCPServerRsv.Destroy)Destroy Send Thread Start
+2025-10-08 09:48:36  [          ] (TCenter1.Destroy)Destroy Over
+2025-10-08 09:48:36  [          ] (TThreadTCPServerRsv.Destroy)Destroy Send Thread Over

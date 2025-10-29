@@ -1,0 +1,128 @@
+2025-10-09 10:35:53  [          ] File    : C:\Users\user\Desktop\RADAR-6600-FA - SRR\RadarATPTest.exe
+2025-10-09 10:35:53  [          ] Version : 1.0.3.4
+2025-10-09 10:35:53  [          ] (TCenter1.Create)Listen Port 設為 6312
+2025-10-09 10:35:53  [          ] (TCenter1.Create)Create Start
+2025-10-09 10:35:53  [          ] (TThreadTCPServerPCClient.ServerSocketListen)TCP/IP Server Listening with :6312
+2025-10-09 10:35:53  [          ] (TCenter1.Create)Create Over
+2025-10-09 10:35:57  [          ] (TThreadTCPServerPCClient.ServerSocketAccept)TCP/IP Client Accept - 192.168.3.3:6312
+2025-10-09 10:35:57  [          ] (TThreadTCPServerPCClient.ServerSocketGetThread)TCP/IP Client Get Thread - 192.168.3.3:64730
+2025-10-09 10:35:57  [          ] (TThreadTCPServerMainPCClient.Create)Create TCP Server Thread OK[192.168.3.3:64730]
+2025-10-09 10:35:57  [          ] (TThreadTCPServerPCClient.ServerSocketGetThread)TCP/IP Client Get Thread - 192.168.3.3:64730 OK
+2025-10-09 10:35:57  [          ] (TThreadTCPServerMainPCClient.ClientExecute)Execute Rsv Data Thread Start[192.168.3.3:64730]
+2025-10-09 10:35:58  [          ] (SajetTransStartType)Function Execute Over
+2025-10-09 10:35:58  [          ] (TThreadTCPServerMainPCClient.executeRsvData.checkLink)Link Remote Server[192.168.3.3:64730]
+2025-10-09 10:35:58  [          ] (TCenter1.onRsvRemoteData)Terminal Data - [G:4][D:3] On LineLine : ExtendStage : ExtendProcess : Extend_PDTerminal : Extend_PD_FA04========================================ATS ATE
+2025-10-09 10:36:24  [          ] (SajetTransferData)Function Execute Start [P:4][C:1][L:21][Data:12_SA_FT01;20020816A;]
+2025-10-09 10:36:24  [          ] (SajetTransferData)Command Data - 【1】12_SA_FT01;20020816A;
+2025-10-09 10:36:24  [          ] (TThreadTCPServerMainPCClient.sendDataToRemote)Add Send Data[P:4][Data:1;12_SA_FT01;20020816A;][192.168.3.3:64730]
+2025-10-09 10:36:24  [          ] (TCenter1.onRsvRemoteData)Rsv Feedback Data : OK;OK;
+2025-10-09 10:36:24  [          ] (SajetTransferData)Command Data Result - 【1】OK;OK;
+2025-10-09 10:36:24  [          ] (SajetTransferData)Exexecute Result=TRUE
+2025-10-09 10:36:27  [          ] (SajetTransferData)Function Execute Start [P:4][C:2][L:26][Data:12_SA_FT01;S001906R5A0008;]
+2025-10-09 10:36:27  [          ] (SajetTransferData)Command Data - 【2】12_SA_FT01;S001906R5A0008;
+2025-10-09 10:36:27  [          ] (TThreadTCPServerMainPCClient.sendDataToRemote)Add Send Data[P:4][Data:2;12_SA_FT01;S001906R5A0008;][192.168.3.3:64730]
+2025-10-09 10:36:27  [          ] (TCenter1.onRsvRemoteData)Rsv Feedback Data : OK;OK;
+2025-10-09 10:36:27  [          ] (SajetTransferData)Command Data Result - 【2】OK;OK;
+2025-10-09 10:36:27  [          ] (SajetTransferData)Exexecute Result=TRUE
+2025-10-09 10:37:22  [          ] (SajetTransferData)Function Execute Start [P:4][C:1][L:21][Data:12_SA_FT01;20020816A;]
+2025-10-09 10:37:22  [          ] (SajetTransferData)Command Data - 【1】12_SA_FT01;20020816A;
+2025-10-09 10:37:22  [          ] (TThreadTCPServerMainPCClient.sendDataToRemote)Add Send Data[P:4][Data:1;12_SA_FT01;20020816A;][192.168.3.3:64730]
+2025-10-09 10:37:22  [          ] (TCenter1.onRsvRemoteData)Rsv Feedback Data : OK;OK;
+2025-10-09 10:37:22  [          ] (SajetTransferData)Command Data Result - 【1】OK;OK;
+2025-10-09 10:37:22  [          ] (SajetTransferData)Exexecute Result=TRUE
+2025-10-09 10:37:24  [          ] (SajetTransferData)Function Execute Start [P:4][C:2][L:26][Data:12_SA_FT01;S001906R5A0008;]
+2025-10-09 10:37:24  [          ] (SajetTransferData)Command Data - 【2】12_SA_FT01;S001906R5A0008;
+2025-10-09 10:37:24  [          ] (TThreadTCPServerMainPCClient.sendDataToRemote)Add Send Data[P:4][Data:2;12_SA_FT01;S001906R5A0008;][192.168.3.3:64730]
+2025-10-09 10:37:24  [          ] (TCenter1.onRsvRemoteData)Rsv Feedback Data : OK;OK;
+2025-10-09 10:37:24  [          ] (SajetTransferData)Command Data Result - 【2】OK;OK;
+2025-10-09 10:37:24  [          ] (SajetTransferData)Exexecute Result=TRUE
+2025-10-09 10:38:44  [          ] (SajetTransferData)Function Execute Start [P:4][C:1][L:21][Data:12_SA_FT01;20020816A;]
+2025-10-09 10:38:44  [          ] (SajetTransferData)Command Data - 【1】12_SA_FT01;20020816A;
+2025-10-09 10:38:44  [          ] (TThreadTCPServerMainPCClient.sendDataToRemote)Add Send Data[P:4][Data:1;12_SA_FT01;20020816A;][192.168.3.3:64730]
+2025-10-09 10:38:44  [          ] (TCenter1.onRsvRemoteData)Rsv Feedback Data : OK;OK;
+2025-10-09 10:38:44  [          ] (SajetTransferData)Command Data Result - 【1】OK;OK;
+2025-10-09 10:38:44  [          ] (SajetTransferData)Exexecute Result=TRUE
+2025-10-09 10:38:47  [          ] (SajetTransferData)Function Execute Start [P:4][C:2][L:26][Data:12_SA_FT01;S001906R5A0001;]
+2025-10-09 10:38:47  [          ] (SajetTransferData)Command Data - 【2】12_SA_FT01;S001906R5A0001;
+2025-10-09 10:38:47  [          ] (TThreadTCPServerMainPCClient.sendDataToRemote)Add Send Data[P:4][Data:2;12_SA_FT01;S001906R5A0001;][192.168.3.3:64730]
+2025-10-09 10:38:47  [          ] (TCenter1.onRsvRemoteData)Rsv Feedback Data : OK;OK;
+2025-10-09 10:38:47  [          ] (SajetTransferData)Command Data Result - 【2】OK;OK;
+2025-10-09 10:38:47  [          ] (SajetTransferData)Exexecute Result=TRUE
+2025-10-09 10:39:01  [          ] (SajetTransferData)Function Execute Start [P:4][C:2][L:26][Data:12_SA_FT01;S001906R5A0001;]
+2025-10-09 10:39:01  [          ] (SajetTransferData)Command Data - 【2】12_SA_FT01;S001906R5A0001;
+2025-10-09 10:39:01  [          ] (TThreadTCPServerMainPCClient.sendDataToRemote)Add Send Data[P:4][Data:2;12_SA_FT01;S001906R5A0001;][192.168.3.3:64730]
+2025-10-09 10:39:01  [          ] (TCenter1.onRsvRemoteData)Rsv Feedback Data : OK;OK;
+2025-10-09 10:39:01  [          ] (SajetTransferData)Command Data Result - 【2】OK;OK;
+2025-10-09 10:39:01  [          ] (SajetTransferData)Exexecute Result=TRUE
+2025-10-09 10:39:01  [          ] (SajetTransferData)Function Execute Start [P:4][C:5][L:241][Data:12_SA_FT01;20020816A;S001906R5A0001;DATATESTr:NA:PASS;G0_RANGEr:1.05:PASS;G0_POWERr:44.41:PASS;G0_ANGLEr:25.09:PASS;G1_RANGEr:1.25:PASS;G1_POWERr:40.98:PASS;G1_ANGLEr:-35.17:PASS;G2_RANGEr:1.50:PASS;G2_POWERr:43.47:PASS;G2_ANGLEr:-3.48:PASS;]
+2025-10-09 10:39:01  [          ] (SajetTransferData)Command Data - 【5】12_SA_FT01;20020816A;S001906R5A0001;DATATESTr:NA:PASS;G0_RANGEr:1.05:PASS;G0_POWERr:44.41:PASS;G0_ANGLEr:25.09:PASS;G1_RANGEr:1.25:PASS;G1_POWERr:40.98:PASS;G1_ANGLEr:-35.17:PASS;G2_RANGEr:1.50:PASS;G2_POWERr:43.47:PASS;G2_ANGLEr:-3.48:PASS;
+2025-10-09 10:39:01  [          ] (TThreadTCPServerMainPCClient.sendDataToRemote)Add Send Data[P:4][Data:5;12_SA_FT01;20020816A;S001906R5A0001;DATATESTr:NA:PASS;G0_RANGEr:1.05:PASS;G0_POWERr:44.41:PASS;G0_ANGLEr:25.09:PASS;G1_RANGEr:1.25:PASS;G1_POWERr:40.98:PASS;G1_ANGLEr:-35.17:PASS;G2_RANGEr:1.50:PASS;G2_POWERr:43.47:PASS;G2_ANGLEr:-3.48:PASS;][192.168.3.3:64730]
+2025-10-09 10:39:01  [          ] (TCenter1.onRsvRemoteData)Rsv Feedback Data : OK;OK;
+2025-10-09 10:39:01  [          ] (SajetTransferData)Command Data Result - 【5】OK;OK;
+2025-10-09 10:39:01  [          ] (SajetTransferData)Exexecute Result=TRUE
+2025-10-09 10:39:01  [          ] (SajetTransferData)Function Execute Start [P:4][C:3][L:43][Data:12_SA_FT01;20020816A;S001906R5A0001;N/A;OK;]
+2025-10-09 10:39:01  [          ] (SajetTransferData)Command Data - 【3】12_SA_FT01;20020816A;S001906R5A0001;N/A;OK;
+2025-10-09 10:39:01  [          ] (TThreadTCPServerMainPCClient.sendDataToRemote)Add Send Data[P:4][Data:3;12_SA_FT01;20020816A;S001906R5A0001;N/A;OK;][192.168.3.3:64730]
+2025-10-09 10:39:01  [          ] (TCenter1.onRsvRemoteData)Rsv Feedback Data : OK;OK;
+2025-10-09 10:39:01  [          ] (SajetTransferData)Command Data Result - 【3】OK;OK;
+2025-10-09 10:39:01  [          ] (SajetTransferData)Exexecute Result=TRUE
+2025-10-09 10:39:56  [          ] SajetTransClose被呼叫
+2025-10-09 10:39:56  [          ] (TCenter1.Destroy)Destroy Start
+2025-10-09 10:39:56  [          ] (TThreadTCPServerPCClient.Destroy)Cloes TCP/IP Server Start
+2025-10-09 10:39:56  [          ] (TThreadTCPServerPCClient.ServerSocketClientDisconnect)TCP/IP Client Disconnect - 192.168.3.3:6312
+2025-10-09 10:39:56  [ERROR     ] (TThreadTCPServerSend.Execute.sendDataToRemote)Write error 6, 控制代碼無效。
+2025-10-09 10:39:56  [ERROR     ] (TThreadTCPServerMainPCClient.ClientExecute.rsvDataFromSocket)Read error 6, 控制代碼無效。[192.168.3.3:64730]
+2025-10-09 10:39:56  [TEST      ] (TThreadTCPServerPCClient.executeRsvData.checkLink)Show Form Connect
+2025-10-09 10:39:56  [          ] (TThreadTCPServerMainPCClient.ClientExecute)Execute Rsv Data Thread Over[192.168.3.3:64730]
+2025-10-09 10:39:56  [          ] (TThreadTCPServerMainPCClient.Destroy)Destroy TCP Server Thread Start[192.168.3.3:64730]
+2025-10-09 10:39:56  [          ] (TThreadTCPServerMainPCClient.Destroy)Destroy TCP Server Thread OK[192.168.3.3:64730]
+2025-10-09 10:39:56  [          ] (TThreadTCPServerSend.Destroy)Destroy Send Thread Start
+2025-10-09 10:39:56  [          ] (TThreadTCPServerSend.Destroy)Destroy Send Thread Over
+2025-10-09 10:39:56  [          ] (TThreadTCPServerPCClient.Destroy)Cloes TCP/IP Server Over
+2025-10-09 10:39:56  [          ] (TCenter1.Destroy)Destroy Over
+2025-10-09 10:39:56  [          ] (TThreadTCPServerRsv.Destroy)Destroy Send Thread Start
+2025-10-09 10:39:56  [          ] (TThreadTCPServerRsv.Destroy)Destroy Send Thread Over
+2025-10-09 10:56:56  [          ] File    : C:\Users\user\Desktop\RADAR-6600-FA - SRR\RadarATPTest.exe
+2025-10-09 10:56:56  [          ] Version : 1.0.3.4
+2025-10-09 10:56:56  [          ] (TCenter1.Create)Listen Port 設為 6312
+2025-10-09 10:56:56  [          ] (TCenter1.Create)Create Start
+2025-10-09 10:56:56  [          ] (TThreadTCPServerPCClient.ServerSocketListen)TCP/IP Server Listening with :6312
+2025-10-09 10:56:56  [          ] (TCenter1.Create)Create Over
+2025-10-09 10:57:03  [          ] (TThreadTCPServerPCClient.ServerSocketAccept)TCP/IP Client Accept - 192.168.3.3:6312
+2025-10-09 10:57:03  [          ] (TThreadTCPServerPCClient.ServerSocketGetThread)TCP/IP Client Get Thread - 192.168.3.3:51511
+2025-10-09 10:57:03  [          ] (TThreadTCPServerMainPCClient.Create)Create TCP Server Thread OK[192.168.3.3:51511]
+2025-10-09 10:57:03  [          ] (TThreadTCPServerPCClient.ServerSocketGetThread)TCP/IP Client Get Thread - 192.168.3.3:51511 OK
+2025-10-09 10:57:03  [          ] (TThreadTCPServerMainPCClient.ClientExecute)Execute Rsv Data Thread Start[192.168.3.3:51511]
+2025-10-09 10:57:04  [          ] (SajetTransStartType)Function Execute Over
+2025-10-09 10:57:04  [          ] (TThreadTCPServerMainPCClient.executeRsvData.checkLink)Link Remote Server[192.168.3.3:51511]
+2025-10-09 10:57:04  [          ] (TCenter1.onRsvRemoteData)Terminal Data - [G:4][D:3] On LineLine : ExtendStage : ExtendProcess : Extend_PDTerminal : Extend_PD_FA04========================================ATS ATE
+2025-10-09 10:57:50  [          ] (SajetTransferData)Function Execute Start [P:4][C:1][L:21][Data:12_SA_FT01;20020816A;]
+2025-10-09 10:57:50  [          ] (SajetTransferData)Command Data - 【1】12_SA_FT01;20020816A;
+2025-10-09 10:57:50  [          ] (TThreadTCPServerMainPCClient.sendDataToRemote)Add Send Data[P:4][Data:1;12_SA_FT01;20020816A;][192.168.3.3:51511]
+2025-10-09 10:57:50  [          ] (TCenter1.onRsvRemoteData)Rsv Feedback Data : OK;OK;
+2025-10-09 10:57:50  [          ] (SajetTransferData)Command Data Result - 【1】OK;OK;
+2025-10-09 10:57:50  [          ] (SajetTransferData)Exexecute Result=TRUE
+2025-10-09 10:57:52  [          ] (SajetTransferData)Function Execute Start [P:4][C:2][L:26][Data:12_SA_FT01;S001906R5A0008;]
+2025-10-09 10:57:52  [          ] (SajetTransferData)Command Data - 【2】12_SA_FT01;S001906R5A0008;
+2025-10-09 10:57:52  [          ] (TThreadTCPServerMainPCClient.sendDataToRemote)Add Send Data[P:4][Data:2;12_SA_FT01;S001906R5A0008;][192.168.3.3:51511]
+2025-10-09 10:57:53  [          ] (TCenter1.onRsvRemoteData)Rsv Feedback Data : OK;OK;
+2025-10-09 10:57:53  [          ] (SajetTransferData)Command Data Result - 【2】OK;OK;
+2025-10-09 10:57:53  [          ] (SajetTransferData)Exexecute Result=TRUE
+2025-10-09 10:58:07  [          ] (SajetTransferData)Function Execute Start [P:4][C:2][L:26][Data:12_SA_FT01;S001906R5A0008;]
+2025-10-09 10:58:07  [          ] (SajetTransferData)Command Data - 【2】12_SA_FT01;S001906R5A0008;
+2025-10-09 10:58:07  [          ] (TThreadTCPServerMainPCClient.sendDataToRemote)Add Send Data[P:4][Data:2;12_SA_FT01;S001906R5A0008;][192.168.3.3:51511]
+2025-10-09 10:58:07  [          ] (TCenter1.onRsvRemoteData)Rsv Feedback Data : OK;OK;
+2025-10-09 10:58:07  [          ] (SajetTransferData)Command Data Result - 【2】OK;OK;
+2025-10-09 10:58:07  [          ] (SajetTransferData)Exexecute Result=TRUE
+2025-10-09 10:58:07  [          ] (SajetTransferData)Function Execute Start [P:4][C:5][L:241][Data:12_SA_FT01;20020816A;S001906R5A0008;DATATESTr:NA:PASS;G0_RANGEr:1.06:PASS;G0_POWERr:43.89:PASS;G0_ANGLEr:26.99:PASS;G1_RANGEr:1.25:PASS;G1_POWERr:40.99:PASS;G1_ANGLEr:-33.01:PASS;G2_RANGEr:1.50:PASS;G2_POWERr:43.24:PASS;G2_ANGLEr:-1.74:PASS;]
+2025-10-09 10:58:07  [          ] (SajetTransferData)Command Data - 【5】12_SA_FT01;20020816A;S001906R5A0008;DATATESTr:NA:PASS;G0_RANGEr:1.06:PASS;G0_POWERr:43.89:PASS;G0_ANGLEr:26.99:PASS;G1_RANGEr:1.25:PASS;G1_POWERr:40.99:PASS;G1_ANGLEr:-33.01:PASS;G2_RANGEr:1.50:PASS;G2_POWERr:43.24:PASS;G2_ANGLEr:-1.74:PASS;
+2025-10-09 10:58:07  [          ] (TThreadTCPServerMainPCClient.sendDataToRemote)Add Send Data[P:4][Data:5;12_SA_FT01;20020816A;S001906R5A0008;DATATESTr:NA:PASS;G0_RANGEr:1.06:PASS;G0_POWERr:43.89:PASS;G0_ANGLEr:26.99:PASS;G1_RANGEr:1.25:PASS;G1_POWERr:40.99:PASS;G1_ANGLEr:-33.01:PASS;G2_RANGEr:1.50:PASS;G2_POWERr:43.24:PASS;G2_ANGLEr:-1.74:PASS;][192.168.3.3:51511]
+2025-10-09 10:58:07  [          ] (TCenter1.onRsvRemoteData)Rsv Feedback Data : OK;OK;
+2025-10-09 10:58:07  [          ] (SajetTransferData)Command Data Result - 【5】OK;OK;
+2025-10-09 10:58:07  [          ] (SajetTransferData)Exexecute Result=TRUE
+2025-10-09 10:58:07  [          ] (SajetTransferData)Function Execute Start [P:4][C:3][L:43][Data:12_SA_FT01;20020816A;S001906R5A0008;N/A;OK;]
+2025-10-09 10:58:07  [          ] (SajetTransferData)Command Data - 【3】12_SA_FT01;20020816A;S001906R5A0008;N/A;OK;
+2025-10-09 10:58:07  [          ] (TThreadTCPServerMainPCClient.sendDataToRemote)Add Send Data[P:4][Data:3;12_SA_FT01;20020816A;S001906R5A0008;N/A;OK;][192.168.3.3:51511]
+2025-10-09 10:58:07  [          ] (TCenter1.onRsvRemoteData)Rsv Feedback Data : OK;OK;
+2025-10-09 10:58:07  [          ] (SajetTransferData)Command Data Result - 【3】OK;OK;
+2025-10-09 10:58:07  [          ] (SajetTransferData)Exexecute Result=TRUE
